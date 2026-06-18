@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+.cache/
+.ipynb_checkpoints/
+
+# Local environments
+.venv/
+venv/
+
+# Local datasets and pretrained/model artifacts
+emotion/
+distilbert-base-uncased/
+distilbert-base-uncased-finetuned-emotion/
+model/
+
+# Python artifacts
+*.pyc
+*.pyo
+
+# Optional large exports
+*.pdf
